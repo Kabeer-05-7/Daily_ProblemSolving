@@ -10,6 +10,7 @@ Daily DSA practice<br>
 <br>
 Repository Stats:
 <br>
-Platform: LeetCode<br>
+Platform: LeetCode
+<br>
 Sync Method: LeetSync<br>
 Primary Language: Java , Mysql , Python  , Pandas <br>
